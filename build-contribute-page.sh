@@ -5,7 +5,7 @@
 CONTRIBUTING_SRC=".github/CONTRIBUTING.md"
 CONTRIBUTING_DEST="docs/contributing.md"
 TMP_FILE=/tmp/page-prefix.tmp
-
+sds
 rm -f $TMP_FILE
 echo '---
 id: contributing
