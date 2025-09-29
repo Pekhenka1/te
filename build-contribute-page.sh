@@ -11,7 +11,7 @@ echo '---
 id: contributing
 title: Contributing
 ---
-' > $TMP_FILE
+' > $TMP_FILEsws
 
 if [ -f "$CONTRIBUTING_SRC" ]; then
     sed 1d $CONTRIBUTING_SRC >> $TMP_FILE
