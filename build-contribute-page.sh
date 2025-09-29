@@ -8,7 +8,7 @@ TMP_FILE=/tmp/page-prefix.tmp
 
 rm -f $TMP_FILE
 echo '---
-id: contributing
+id: contributingdsds
 title: Contributing
 ---
 ' > $TMP_FILE
