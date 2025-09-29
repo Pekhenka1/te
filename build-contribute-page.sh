@@ -7,7 +7,7 @@ CONTRIBUTING_DEST="docs/contributing.md"
 TMP_FILE=/tmp/page-prefix.tmp
 
 rm -f $TMP_FILE
-echo '---
+echo '---q
 id: contributing
 title: Contributing
 ---
